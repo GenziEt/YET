@@ -1,32 +1,32 @@
 {
-  "name": "YET — Fleet Dashboard",
-  "short_name": "YET Fleet",
-  "description": "Last-mile fleet visibility dashboard for YET managers: live map, trips, geofences, separations, pilot telemetry.",
+  "name": "MET \u2014 Fleet Intelligence",
+  "short_name": "MET Fleet",
+  "description": "Last-mile fleet visibility dashboard for MET fleet managers: live map, trips, geofences, separations, pilot telemetry.",
   "id": "/dashboard",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "landscape",
-  "background_color": "#0D1420",
-  "theme_color": "#0D1420",
+  "background_color": "#F3F6FA",
+  "theme_color": "#F3F6FA",
   "lang": "en",
   "dir": "ltr",
   "icons": [
     {
-      "src": "/met-logo.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "/met-logo.jpg",
+      "sizes": "448x560",
+      "type": "image/jpeg",
       "purpose": "any"
-    },
-    {
-      "src": "/met-logo.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "maskable"
     }
   ],
   "shortcuts": [
-    { "name": "Fleet map", "url": "/?view=fleet" },
-    { "name": "Reports", "url": "/?view=reports" }
+    {
+      "name": "Fleet map",
+      "url": "/?view=fleet"
+    },
+    {
+      "name": "Reports",
+      "url": "/?view=reports"
+    }
   ]
 }
